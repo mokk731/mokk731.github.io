@@ -656,11 +656,15 @@ E3-1225 v3 自带的是 HD P4600 核显。这颗核显在 Monterey 下理论上�
 SMBIOS 提示：作者在说明中提到，如果只用核显装 Monterey，建议将 SMBIOS 改为 iMac16,1，这与我们之前讨论的一致。
 由于很难找到“H81 + E3-1225 v3 核显 + Monterey”的完全同款配置，建议你以 dtcu0ng 的 EFI 为基础框架，重点修改 config.plist 中的显卡与 SMBIOS 部分。在启动前，务必记得生成一套属于你自己的 SMBIOS 序列号，不要直接使用作者文件里的。
 
+
 核显是唯一的坑（必须处理）                                                                                                         
     E3-1225 v3 的核显是工作站版 P4600，设备 ID 0x041A，macOS 不认。需要在 config 的 DeviceProperties 里仿冒成 HD4600：
   单核显点亮显示器：AAPL,ig-platform-id = 0D220003，device-id = 12040000                                                              
  显示器务必接主板的 HDMI/DVI 口，别用 VGA（Haswell 帧缓冲对 VGA 支持很差，容易黑屏/花屏
-
+Monterey 就是这平台最后一个“干净”版本——13 Ventura 起 Apple 砍掉了 Haswell 核显驱动，要靠 OCLP 打补丁，不建议。Monterey 下核显加速、硬解都是原生支持，无需任何 root 补丁。
+核显注入（P4600 仿冒 0x0412，参考 MSI-P33 那个
+https://github.com/ImaginingMaker/MSI-H81M-P33-Hackintosh-EFI
+https://github.com/licat233/EFI-OpenCore-i3-i5-haswell-cpu-h81-alc662-HD4600
 
 
 
