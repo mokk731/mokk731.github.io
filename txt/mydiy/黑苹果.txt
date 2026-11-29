@@ -658,6 +658,18 @@ SMBIOS 提示：作者在说明中提到，如果只用核显装 Monterey，建�
 由于很难找到“H81 + E3-1225 v3 核显 + Monterey”的完全同款配置，建议你以 dtcu0ng 的 EFI 为基础框架，重点修改 config.plist 中的显卡与 SMBIOS 部分。在启动前，务必记得生成一套属于你自己的 SMBIOS 序列号，不要直接使用作者文件里的。
 (**): macOS 12 Monterey does not support iMac15,1 or older SMBIOS, use iMac16,1 (if you only have iGPU) or iMac17,1 (if you have dGPU).
 
+在 OCAuxiliaryTools 中给 P4600 仿冒 HD4600，核心是在 DeviceProperties 里为核显路径添加 device-id 和 AAPL,ig-platform-id 这两个键值。不过需要先提醒你：macOS Monterey 官方已移除对 Haswell 核显的原生支持，所以即便正确仿冒，驱动成功的概率也较低，可能需要配合 OpenCore Legacy Patcher 才能实现。
+具体操作步骤
+    打开 OCAuxiliaryTools，载入你的 config.plist。
+    找到左侧的 DeviceProperties 区域，点击 Add 下方。
+    新建一个字典项，路径填写为：PciRoot(0x0)/Pci(0x2,0x0)（这是 Intel 核显的标准 PCI 地址）。
+    在这个路径下，添加以下两个子项（类型均选 Data）：
+        device-id：填入 12040000。这是把设备 ID 伪装成 HD4600 的 ID（0x0412 倒序）。
+        AAPL,ig-platform-id：填入 0300220D。这是 Haswell 桌面端用于显示输出的缓冲帧 ID。
+
+
+
+
 
 z-ai/glm-5.3-flash 
 核显是唯一的坑（必须处理）                                                                                                         
