@@ -693,14 +693,10 @@ https://github.com/licat233/EFI-OpenCore-i3-i5-haswell-cpu-h81-alc662-HD4600
                        
     注意 data 是小端倒序填的：0x0D220003 → 两两一组 0D 22 00 03 → 倒过来 03 00 22 0D；0x00000412 → 12 04 00 00。                          
                                                                                                                                           
-    OCAT 操作步骤      
-                                                                                                                                          
-                                                                           
+    OCAT 操作步骤                                                            
     1. OCAT 打开你的 config.plist，切到 设备属性（DeviceProperties） 页面。                                                               
-    2. 在 Add（添加） 区域的左侧设备列表点 +（添加设备），输入路径：
-                                                                                                                                          
-       PciRoot(0x0)/Pci(0x2,0x0)                                                                                                          
-                                                         
+    2. 在 Add（添加） 区域的左侧设备列表点 +（添加设备），输入路径：                                                                                                                                   
+       PciRoot(0x0)/Pci(0x2,0x0)                                                                                                                                                               
     3. 选中这个路径，右侧属性表点 +（添加属性），第一条：                                                                                 
       • Key：AAPL,ig-platform-id，Type 选 Data（数据），Value 填 0300220D（若输入框要求分隔就填 03 00 22 0D，不带 0x）                    
     4. 再加第二条：                                                                                                                       
@@ -724,8 +720,7 @@ https://github.com/licat233/EFI-OpenCore-i3-i5-haswell-cpu-h81-alc662-HD4600
           </dict>                                                                                                                         
       </dict>                                                                                                                             
                                                                                                                                           
-    验证与排错         
-                                                                                                                                          
+    验证与排错                                                                                                                                                  
     • BIOS 里把主显示设备设为 iGPU/IGFX，显示器接主板 HDMI/DVI（VGA 大概率黑屏）。                                                        
     • 装好后“关于本机”应显示 Intel HD Graphics 4600 1536 MB；进系统后用 Hackintool 看 IGPU 是否已挂载 AppleIntelFramebuffer。
     • 0300220D 不亮的话，备选 07002216（输出用）。                                                                                        
