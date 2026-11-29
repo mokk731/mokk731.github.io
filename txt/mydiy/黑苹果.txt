@@ -649,6 +649,7 @@ macOS Sequoia 15.0 正式版 原版镜像
 202611
 E3-1225 v3 ,H81 主板，安装黑苹果macOS12  Monterey
 
+deepseek
 https://github.com/dtcu0ng/H81M-DS2-Hackintosh
 硬件匹配度：作者使用的正是技嘉 H81 主板和 Intel Xeon E3-1241 v3 处理器，并且明确说明兼容其他 H81 主板，也测试过 macOS Monterey Beta,,Haswell 平台官方支持的最高 macOS 版本也正是 Monterey 。
 关键差异：作者当时使用的是独立显卡（GT 730），而不是你 E3-1225 v3 自带的核显。因此，这个 EFI 里的显卡配置部分无法直接套用，你需要移除它的独显相关设置，并自己注入适合 HD P4600 的核显仿冒 ID。
@@ -656,7 +657,7 @@ E3-1225 v3 自带的是 HD P4600 核显。这颗核显在 Monterey 下理论上�
 SMBIOS 提示：作者在说明中提到，如果只用核显装 Monterey，建议将 SMBIOS 改为 iMac16,1，这与我们之前讨论的一致。
 由于很难找到“H81 + E3-1225 v3 核显 + Monterey”的完全同款配置，建议你以 dtcu0ng 的 EFI 为基础框架，重点修改 config.plist 中的显卡与 SMBIOS 部分。在启动前，务必记得生成一套属于你自己的 SMBIOS 序列号，不要直接使用作者文件里的。
 
-
+z-ai/glm-5.3-flash 
 核显是唯一的坑（必须处理）                                                                                                         
     E3-1225 v3 的核显是工作站版 P4600，设备 ID 0x041A，macOS 不认。需要在 config 的 DeviceProperties 里仿冒成 HD4600：
   单核显点亮显示器：AAPL,ig-platform-id = 0D220003，device-id = 12040000                                                              
