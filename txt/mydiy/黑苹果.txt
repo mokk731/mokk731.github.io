@@ -728,6 +728,15 @@ https://github.com/licat233/EFI-OpenCore-i3-i5-haswell-cpu-h81-alc662-HD4600
     • 以后若加了 AMD 独显、核显只做计算：platform-id 换成 0B001204（data 值 CwASBA==）。                                                  
     • Haswell 一般不需要 framebuffer-stolenmem/DVMT 那套补丁（那是 Coffee Lake 以后的事），别多加。          
 
+----------
+我的操作：EFI
+
+1，在 OCAuxiliaryTools 中给 P4600 仿冒 HD4600，核心是在 DeviceProperties 里为核显路径添加 device-id 和 AAPL,ig-platform-id 这两个键值
+AAPL,ig-platform-id：  填入 07002216。        这是 Haswell 桌面端用于显示输出的缓冲帧 ID。 0300220D 不亮黑屏
+device-id：    填入 12040000。                这是把设备 ID 伪装成 HD4600 的 ID（0x0412 倒序）。
+
+2，将 SMBIOS 改为 iMac16,1  
 
 
 
+--------------------------------------------------------------------------------------------
