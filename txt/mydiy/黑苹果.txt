@@ -728,9 +728,9 @@ https://github.com/licat233/EFI-OpenCore-i3-i5-haswell-cpu-h81-alc662-HD4600
     • 以后若加了 AMD 独显、核显只做计算：platform-id 换成 0B001204（data 值 CwASBA==）。                                                  
     • Haswell 一般不需要 framebuffer-stolenmem/DVMT 那套补丁（那是 Coffee Lake 以后的事），别多加。          
 ----------
-
-FB:0300220D
-Intel HD Graphics P4600 7 MB  太小了，以前是1.5Gb
+AAPL,ig-platform-id
+FB:07002216     Intel HD Graphics P4600 7 MB  太小了，以前是1.5Gb
+   0300220D     不亮黑屏
 
 
 
