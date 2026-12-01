@@ -577,9 +577,11 @@ Stats-2.11.67           macOS system monitor in your menu bar   macos Catalina 1
 
 https://github.com/brave/brave-browser
 Brave-Browser-x64v1.69.168       macos Catalina 10.15
+目前的 Chrome 128 版将成为 macOS Catalina 的 Mac 最后一个官方支持版本。
 
 https://github.com/brave/brave-browser/releases/download/v1.92.143/Brave-Browser-x64.dmg  
 Release v1.92.143 (Chromium 150.0.7871.182)   macOS Monterey 12 
+Chrome浏览器的第150版本将成为最后一个支持苹果macOS 12 Monterey系统的版本
 
 
 https://www.videolan.org/vlc/download-macosx.html
