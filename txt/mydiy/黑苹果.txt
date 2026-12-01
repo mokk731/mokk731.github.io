@@ -576,7 +576,8 @@ https://github.com/exelban/stats
 Stats-2.11.67           macOS system monitor in your menu bar   macos Catalina 10.15
 
 https://github.com/brave/brave-browser
-Brave-Browser-x64v1.69.168       macos Catalina 10.15
+https://github.com/brave/brave-browser/releases/download/v1.69.168/Brave-Browser-x64.dmg
+Release v1.69.168 (Chromium 128.0.6613.138)     macos Catalina 10.15
 目前的 Chrome 128 版将成为 macOS Catalina 的 Mac 最后一个官方支持版本。
 
 https://github.com/brave/brave-browser/releases/download/v1.92.143/Brave-Browser-x64.dmg  
