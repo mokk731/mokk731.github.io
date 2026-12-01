@@ -727,6 +727,21 @@ https://github.com/licat233/EFI-OpenCore-i3-i5-haswell-cpu-h81-alc662-HD4600
     • HDMI 每次开机要重新插拔才亮 → NVRAM → boot-args 加 igfxonln=1。                                                                     
     • 以后若加了 AMD 独显、核显只做计算：platform-id 换成 0B001204（data 值 CwASBA==）。                                                  
     • Haswell 一般不需要 framebuffer-stolenmem/DVMT 那套补丁（那是 Coffee Lake 以后的事），别多加。          
+----------
+
+FB:0300220D
+Intel HD Graphics P4600 7 MB  太小了，以前是1.5Gb
+
+
+
+推荐的 FB 设置：
+
+* 0x0D220003（桌面版，缺省值）52m      0300220D
+* 0x0A160000（移动版，缺省值）209
+* 0x0A260005（移动版，推荐）.  52         0500260A
+* 0x0A260006（移动版，推荐）.  52         0600260A
+
+
 
 ----------
 我的操作：EFI
@@ -740,3 +755,7 @@ device-id：    填入 12040000。                这是把设备 ID 伪装成 H
 
 成功在E3-H81上安装 黑苹果macOS12  Monterey
 --------------------------------------------------------------------------------------------
+
+
+
+
