@@ -782,6 +782,8 @@ https://heipg.cn/tutorial/patching-intel-igpu-opencore.html
 AAPL,ig-platform-id
 FB:07002216     Intel HD Graphics P4600 7 MB  太小了，以前是1.5Gb
    0300220D     不亮黑屏
+   0A00260A     不亮黑屏
+   0A002E0A     Intel HD Graphics P4600 7 MB  太小了          #############
 
 
 ----------
