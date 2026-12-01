@@ -791,7 +791,7 @@ FB:07002216     Intel HD Graphics P4600 7 MB  太小了，以前是1.5Gb
 我的操作：EFI
 
 1，在 OCAuxiliaryTools 中给 P4600 仿冒 HD4600，核心是在 DeviceProperties --PciRoot(0x0)/Pci(0x2,0x0) 里为核显路径添加 device-id 和 AAPL,ig-platform-id 这两个键值
-AAPL,ig-platform-id：  填入 0600260A 。        这是 Haswell 桌面端用于显示输出的缓冲帧 ID。 0300220D 不亮黑屏
+AAPL,ig-platform-id：  填入 0600260A ,显存 1.5Gb   ,    这是 Haswell 桌面端用于显示输出的缓冲帧 ID。   填入  0300220D  ,不亮黑屏 。   填入  07002216 ，0A002E0A ，  Intel HD Graphics P4600 7 MB  太小了 。
 device-id：    填入 12040000 。                这是把设备 ID 伪装成 HD4600 的 ID（0x0412 倒序）。
 
 2，将 SMBIOS 改为 iMac16,1  
