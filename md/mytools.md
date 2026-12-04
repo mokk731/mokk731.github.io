@@ -123,13 +123,17 @@
 
 
 
-## BT磁力搜索
+## BT磁力搜索网盘搜索
+
+#### [吴签磁力](https://wuqianyu.top/)
 
 #### [磁力猫](https://www.cilimao.beer/)
 
 #### [SkrBT](https://skrbtyx.top/)
 
-#### [吴签磁力](https://wuqianyu.top/)
+#### [盘友圈](https://panyq.com/)
+
+
 
 #### [国内PT下载站](https://mokk731.github.io/txt/国内PT下载站.txt)
 
