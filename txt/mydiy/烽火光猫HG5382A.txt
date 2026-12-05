@@ -1,0 +1,9 @@
+## 烽火光猫HG5382A
+
+烽火光猫HG5382A刷机教程
+https://www.bilibili.com/video/BV1TokWz6Ede
+
+https://github.com/Smart-D/hg5382a-ponwrt-guide
+烽火 HG5382A / HG5582A / HG5585F 刷 PonWrt 完整指南：factory 校准恢复、VLAN/802.1p、OLT 兼容与 10 个踩坑
+
+闲鱼30元
