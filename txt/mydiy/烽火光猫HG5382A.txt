@@ -6,5 +6,5 @@ https://www.bilibili.com/video/BV1TokWz6Ede
 https://github.com/Smart-D/hg5382a-ponwrt-guide
 烽火 HG5382A / HG5582A / HG5585F 刷 PonWrt 完整指南：factory 校准恢复、VLAN/802.1p、OLT 兼容与 10 个踩坑
 
-闲鱼35元 , 芯片散热比 诺基亚贝尔XG-040G-MD 好 .  电信的光双模   XG-PON 10gE-PON
+闲鱼35元 , 芯片散热比 诺基亚贝尔XG-040G-MD 好 .  电信的光双模   XG-PON + 10G-EPON
 必须确认光模块型号：HG5382A 用 UX3361，HG5382A3 用 UX3363
