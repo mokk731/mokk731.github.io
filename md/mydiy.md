@@ -74,7 +74,7 @@
 
 #### [小米路由器 WR30U](https://mokk731.github.io/txt/mydiy/小米路由器WR30U.txt)
 #### [诺基亚贝尔XG-040G-MD](https://mokk731.github.io/txt/mydiy/诺基亚贝尔XG-040G-MD.txt)
-#### [小米路由器 WR30U](https://mokk731.github.io/txt/mydiy/小米路由器WR30U.txt)
+#### [烽火光猫HG5382A](https://mokk731.github.io/txt/mydiy/烽火光猫HG5382A.txt)
 
 
 
