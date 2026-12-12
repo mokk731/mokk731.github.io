@@ -72,7 +72,7 @@ CR8808—移动 有网络锁，要刷成CR8806—联通， CR8809—电信 可�
 5, 其它openwrt ROM
 
    https://github.com/luyanci/immortalwrt-ax3000                                      ###########  最终选择，能用。
-   https://github.com/luyanci/immortalwrt-ax3000/releases/download/ci-immortalwrt-ax3000-2305-20250411-121248-UTC/immortalwrt-ipq50xx-arm-redmi_ax3000-squashfs-nand-factory.ubi      
+   https://github.com/luyanci/immortalwrt-ax3000/releases/download/ci-immortalwrt-ax3000-2305-20250411-121248-UTC/immortalwrt-ipq50xx-arm-redmi_ax3000-squashfs-nand-factory.ubi       ###########
    https://github.com/luyanci/immortalwrt-ax3000/releases/download/ci-immortalwrt-ax3000-2305-DSA-20250411-121243-UTC/immortalwrt-ipq50xx-arm-redmi_ax3000-squashfs-nand-factory.ubi
     5G wifi正常，RAM总166M,空闲40M , CoreMark : 5520.048990   ，软件源能用
    ImmortalWrt 23.05-SNAPSHOT ci-20250411-121243-2e9e5c6b / LuCI openwrt-23.05 branch git-25.097.37598-28905d9
