@@ -622,6 +622,7 @@ z-ai/glm-5.2             比较正常 api有时忙
    Curl https://x.com/XXXX  , （带 Mozilla/5.0 报头 + 走代理）。 显示最后10个消息及时间 .
     在飞书中完整输出文本，保留原有格式, 不要输出表格。   不输出文件。  并写入 skill 。
     加入定时任务，每天10am,10pm执行。
+    https://nitter.netbub.com/XXXX    https://ruf.st/XXXX    X镜像站
 
 ----------------
 
