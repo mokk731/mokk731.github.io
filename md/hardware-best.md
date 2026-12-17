@@ -12,7 +12,7 @@
 |看电视app：           | 小薇直播,,TV-box  灵犀直播TV ,  电视直播Pro  , my-tv  ,荐片pc+app                   |
 |在线免费电影：         | www.smdyy.cc 神马电影网 ,  www.pkmp4.xyz 片库 ,  www.dygod.net 电影天堂    ,       |
 | 耳机：               |      飞利浦9500                                                                 | 
-| 万用表:              |  DT9205A   ,     胜利890D,    优利德UT39A+                                      |
+| 万用表:              |  DT9205A   ,   胜利890D, 优利德UT39A+ , UT33B+                                 |
 |咖啡豆：              | sinloy辛鹿蓝山                                                                   | 
 |快速充电头：           | 乐视EQ-24BCN 24W 东洋代工 USB-A 18元,,    酷态科ZMIHA612 18W USB-A 25元 ,         |
 |电动牙刷：            | 飞利浦HX6730 249元   .    徕芬扫振电动牙刷 LFTB01-P                                 |
