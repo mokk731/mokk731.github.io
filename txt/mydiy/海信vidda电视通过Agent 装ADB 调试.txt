@@ -47,4 +47,7 @@ adb install -r D:\temp\222\111\kodi-21.3-Omega-32.apk
 ------------
 
 
+结果：
+
+成功开机自动进入 Android TV Aerial 桌面  。。。。。。
 
