@@ -94,6 +94,8 @@
 
 #### [HK1-box电视盒子](https://mokk731.github.io/txt/mydiy/HK1-box.txt)
 
+#### [海信vidda电视通过Agent装ADB调试去广告](https://mokk731.github.io/txt/mydiy/海信vidda电视通过Agent装ADB调试去广告.txt)
+
 
 
 #### [小雅影音库+TV](https://mokk731.github.io/txt/mydiy/小雅影音库+TV.txt)
