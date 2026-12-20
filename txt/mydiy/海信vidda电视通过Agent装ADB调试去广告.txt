@@ -1,4 +1,4 @@
-## 海信vidda电视 通过 Agent 装ADB 调试
+## 海信vidda电视通过Agent装ADB调试去广告
 
 
 https://github.com/pengchujin/aerial-tv               ###########
