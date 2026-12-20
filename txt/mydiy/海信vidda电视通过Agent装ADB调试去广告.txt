@@ -53,4 +53,4 @@ adb install -r D:\temp\222\111\kodi-21.3-Omega-32.apk
 成功开机自动进入 Android TV Aerial 桌面  。。。。。。
 
 kodi开机启动,  调好kodi 的iptv m3u设置， 开机可以直接看到 湖南卫视。。。
-https://mokk731.github.io/txt/%E8%87%AA%E5%88%B6%E5%8D%AB%E8%A7%86iptv%E7%94%B5%E8%A7%86%E6%BA%90.m3u
+https://mokk731.github.io/txt/自制卫视iptv电视源.m3u
