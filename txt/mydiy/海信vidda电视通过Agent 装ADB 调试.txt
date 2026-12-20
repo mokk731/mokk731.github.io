@@ -1,0 +1,50 @@
+## 海信vidda电视 通过 Agent 装ADB 调试
+
+
+https://github.com/pengchujin/aerial-tv               ###########
+https://github.com/AIshihzong/awesome-tv-debloat
+
+vidda 32V1F-R 电视   1+8G
+
+工厂菜单里还有清空数据、调屏幕参数、写密钥的选项。只改 To Fac，别动其他选项。
+
+设置 → 声音，关闭 杜比全景声。不关的话，下一步的「声音平衡」是灰的，选不了。
+设置 → 声音 → 专业音响设置 → 声音平衡，进入滑块后快速交替按遥控器 确认 和 菜单， 直到屏幕左上角出现绿色的 M。
+按 菜单 打开工厂菜单，进入 选项，把最上面的 To Fac 从 U 改成 M，然后关机重启。
+重启后如果停在信号搜索或自动搜台页面：按 主页键，再按 菜单， 把开机进入的信号源（选项有 上次信号源、主页、直播电视、HDMI）改成 主页。
+设置 → 全部设置，连续按 菜单，打开原生 Android 设置。 #120 的机型是从 设置 → 关于 → 本机信息 打开的。原生设置里移动不方便时，打开遥控器的指向（光标）功能。
+关于手机 → 连续按 版本号（Build）进入开发者模式；再到 系统 → 开发者选项， 打开 USB 调试 和 无线调试，弹窗选 允许。
+在电脑上运行 adb connect <电视IP>:5555。第一次可能显示 failed to authenticate， 这时在电视的弹窗上选「允许」并勾选「始终允许」，adb devices 显示 device 就连上了。
+教程里提到，反复修改 To Fac 可能让 USB 失灵，重置电视（设置 → 全部重置）后再改成 M 才恢复。 重置通常会清掉电视上的设置和数据，所以改一次就够，不要把它当成常规步骤。
+
+
+
+
+adb connect 192.168.10.XXX:5555
+海信/Vidda 的升级服务包名通常包含 upgrade 或 更新 字样，可以用 adb shell pm list packages | grep -i upgrade 查找。禁用后电视不会自动检查和下载更新
+ adb shell pm disable-user --user 0 com.jamdeo.updateservice   # OTA 服务 
+ 
+adb install -r D:\temp\222\111\kodi-21.3-Omega-32.apk
+
+
+
+------------
+
+通过 Agent:
+请帮我把开源电视桌面 Aerial 装到我的电视上，并设为开机进入的桌面。
+电视 IP：192.168.10.XXX
+保持 ADB 常开：要
+
+安装说明在这里：https://aerial.qust.me/agent.md
+（打不开时用 https://raw.githubusercontent.com/pengchujin/aerial-tv/main/site/agent.md ）
+
+请先完整读完安装说明再动手，然后在我的电脑上亲自运行命令，不要只把步骤告诉我。需要我在电视上操作时提醒我。
+最后按说明里的「验收」，把这几条命令的原始输出原样贴给我：
+- adb shell "cmd package resolve-activity --brief -a android.intent.action.MAIN -c android.intent.category.HOME"
+- adb shell settings get secure enabled_accessibility_services
+- 按主页键后的 adb shell "dumpsys window | grep mCurrentFocus"
+
+------------
+
+
+
