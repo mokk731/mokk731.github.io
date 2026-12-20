@@ -1,4 +1,5 @@
 ## 海信vidda电视通过Agent装ADB调试去广告
+202612
 
 
 https://github.com/pengchujin/aerial-tv               ###########
