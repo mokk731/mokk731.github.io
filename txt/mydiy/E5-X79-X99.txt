@@ -761,19 +761,19 @@ E5-2698B V3  16/32   	2 to 3.4 GHz	  	40MB            63元
 
 
 
-E5-2698B V3         主机功耗W     CPU功耗W     温度C
+E5-2698B V3         主机功耗W     CPU功耗W     温度C       CPU-Z Multi-Thread x64
 C4T4
 低                                
 高FPU                           
 
-C6T6  ***
+C6T6  
 低                                  18     
-高CPU                               38         67
+高CPU                               38         67         1860
 高FPU                               46         81
 
-C8T8
+C8T8  ***
 低                                  18              
-高CPU                               40         69
+高CPU                               40         69         2380
 高FPU                               48         80
 
 
