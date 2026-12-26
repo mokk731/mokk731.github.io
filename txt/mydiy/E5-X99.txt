@@ -1,0 +1,61 @@
+
+## E5-X99
+
+20261224
+ 
+E5-2698B V3  16/32   	2 to 3.4 GHz	  	40MB            63元
+10C-25X , 8C-27X ,  6C-29X , 4C-31X
+
+昂迅 X99-P3-v5.2  DDR3     C612      6相供电直出          180元  
+
+
+
+E5-2698B V3         主机功耗W     CPU功耗W     温度C       CPU-Z Multi-Thread x64
+C4T4
+低                                
+高FPU                           
+
+C6T6  
+低                                  18     
+高CPU                               38         67          1860
+高FPU                               46         81
+
+C8T8  ***
+低                    60            18              
+高CPU                 122           40         69          2380
+高FPU                 147           48         80
+
+C10T10  
+低                                  18              
+高CPU                               39         67          2770
+高FPU                               49         78
+
+
+
+----------------------------------------------------------------
+
+昂迅官网
+http://www.angxunmb.com/web/index.php?topclassid=16&classid=64&id=395
+
+bios
+http://www.angxunmb.com/web/userfiles/download/X99-P3V5.23_X99_005_2025-11-5.rar
+
+重启后不停按键盘的"F11"键进入主板的快捷引导界面
+
+
+
+
+X99一键鸡血工具V3  图拉丁GJ 
+
+https://www.bilibili.com/video/BV1cDev6REfy/
+x99鸡血bios教程+关核心教程
+
+
+https://www.bilibili.com/video/BV1Tw4m1k7Nn/
+一键鸡血教程，负压太高关核救砖教程，新增多项降压预设，X99一键鸡血工具V3
+X99鸡血一键制作 https://pan.quark.cn/s/2ed748439d38
+
+
+https://www.bilibili.com/video/BV1EN4J6REbQ/
+E5保姆级优化指南！包含主板选择+MOS散热+刷鸡血+救砖+BIOS优化「穷数码」
+2698bv3 鸡血 ，关核10核，关超线程，cpu能稳定3.4G
