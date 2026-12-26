@@ -9,7 +9,7 @@ E5-2698B V3  16/32   	2 to 3.4 GHz	  	40MB            63元
 昂迅 X99-P3-v5.2  DDR3     C612      6相供电直出          180元  
 主板: X99-P3  v5.26    C612   NCT6797   
 BOIS: AM 5.11  10/20/2026
-PCI-E 1.0  X16  2.5GT/S
+PCI-E 3.0  X16  8GT/S   当前：PCI-E 1.0  X16  2.5GT/S
 
 
 
