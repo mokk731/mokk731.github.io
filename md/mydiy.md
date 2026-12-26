@@ -111,6 +111,8 @@
 
 #### [E5-X79-X99](https://mokk731.github.io/txt/mydiy/E5-X79-X99.txt)
 
+#### [E5-X99-DDR3](https://mokk731.github.io/txt/mydiy/E5-X99.txt)
+
 #### [E3-H81](https://mokk731.github.io/txt/mydiy/E3-H81.txt)
 
 #### [E-2100-8代志强](https://mokk731.github.io/txt/mydiy/E-2100-8代志强.txt)
