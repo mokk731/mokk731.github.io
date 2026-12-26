@@ -21,8 +21,9 @@ Realtek RTL8168/8111 PCI-E Gigabit Ethernet Adapter (PHY: Realtek RTL8111)
 
 E5-2698B V3         主机功耗W     CPU功耗W     温度C       CPU-Z Multi-Thread x64
 C4T4
-低                                
-高FPU                           
+低                      57          17
+高CPU                  109          35         63          1360   
+高FPU                  128          41         75
 
 C6T6  
 低                     58           18     
