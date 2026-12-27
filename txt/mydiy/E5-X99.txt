@@ -42,7 +42,9 @@ C10T10
 
 
 AIDA64 的CPU功耗应该不准确，偏小。
+
 ----------------------------------------------------------------
+
 
 昂迅官网
 http://www.angxunmb.com/web/index.php?topclassid=16&classid=64&id=395
@@ -69,3 +71,21 @@ X99鸡血一键制作 https://pan.quark.cn/s/2ed748439d38
 https://www.bilibili.com/video/BV1EN4J6REbQ/
 E5保姆级优化指南！包含主板选择+MOS散热+刷鸡血+救砖+BIOS优化「穷数码」
 2698bv3 鸡血 ，关核10核，关超线程，cpu能稳定3.4G
+
+----------------------------------------------------------------
+
+https://snow930.github.io/
+https://snow930.github.io/boards/angxun-x99-p3-v5-23/
+Snow X99 定制 BIOS
+为X99 主板集专为玩家重构的中英对照与批注菜单、全动态睿频与三路负压、隐藏菜单、原生 ReBAR 和安全刷写于一体，下载前即可精确核对你的硬件方案
+
+
+官网门户 ： https://snow930.github.io/
+
+GitHub 开源仓库： https://github.com/snow930/SnowMod-X99BIOS  
+
+核心特性： - 原生 Resizable BAR / ReBarDxe 适配 - SnowMod v5：IA / CLR / SA 三路独立负压 + 底层默认 [-] 符号 + PCU CSR 功耗墙 + 双路 MpAll 同步 - 全系40套标配 _DEF 原版默认伴随版（老亮机卡/无GOP/MBR盘防黑屏） - SimSun 16px 零缺字中英批注菜单 + 8MB *_BIOS_ONLY.bat 安全交互刷写 
+
+https://github.com/snow930/SnowMod-X99BIOS/tree/main/Angxun-X99-P3-V5.23
+
+
