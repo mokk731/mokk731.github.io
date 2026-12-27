@@ -84,7 +84,10 @@ Snow X99 定制 BIOS
 
 GitHub 开源仓库： https://github.com/snow930/SnowMod-X99BIOS  
 
-核心特性： - 原生 Resizable BAR / ReBarDxe 适配 - SnowMod v5：IA / CLR / SA 三路独立负压 + 底层默认 [-] 符号 + PCU CSR 功耗墙 + 双路 MpAll 同步 - 全系40套标配 _DEF 原版默认伴随版（老亮机卡/无GOP/MBR盘防黑屏） - SimSun 16px 零缺字中英批注菜单 + 8MB *_BIOS_ONLY.bat 安全交互刷写 
+核心特性： - 原生 Resizable BAR / ReBarDxe 适配 
+- SnowMod v5：IA / CLR / SA 三路独立负压 + 底层默认 [-] 符号 + PCU CSR 功耗墙 + 双路 MpAll 同步 
+- 全系40套标配 _DEF 原版默认伴随版（老亮机卡/无GOP/MBR盘防黑屏） 
+- SimSun 16px 零缺字中英批注菜单 + 8MB *_BIOS_ONLY.bat 安全交互刷写 
 
 https://github.com/snow930/SnowMod-X99BIOS/tree/main/Angxun-X99-P3-V5.23
 
