@@ -196,6 +196,23 @@ sudo ntpdate -s time.nist.gov
 
 --------------------------------------------------------------------------------------------------
 
+HK1-box电视盒子
+
+0 6 * * * sudo nmcli radio wifi off
+1 6 * * * sudo nmcli radio wifi on
+
+2 6 * * * sudo /usr/bin/docker restart v2raya
+3 6 * * * sudo /usr/bin/docker restart hermes
+
+10 13 * * * sudo /bin/bash /home/public/hermes-tmp/ping_test/ping_test.sh
+
+0 18 * * * sudo nmcli radio wifi off
+1 18 * * * sudo nmcli radio wifi on
+
+
+10 5 * * 1 sudo reboot
+
+
 
 --------------------------------------------------------------------------------------------------
 
