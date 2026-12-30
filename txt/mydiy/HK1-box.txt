@@ -590,14 +590,19 @@ docker run -d --name='tinyproxy' -p 8888:8888 monokal/tinyproxy:latest ANY
 
 # 任务计划
 
-# 2 8 * * * sudo /usr/bin/docker restart hermes2
-0 8 * * * sudo /usr/bin/docker restart v2raya
-1 8 * * * sudo nmcli radio wifi off
-2 8 * * * sudo nmcli radio wifi on
+0 6 * * * sudo nmcli radio wifi off
+1 6 * * * sudo nmcli radio wifi on
+
+2 6 * * * sudo /usr/bin/docker restart v2raya
+3 6 * * * sudo /usr/bin/docker restart hermes
+
+10 13 * * * sudo /bin/bash /home/public/hermes-tmp/ping_test/ping_test.sh
+
+0 18 * * * sudo nmcli radio wifi off
+1 18 * * * sudo nmcli radio wifi on
 
 
-# 0 7 * * 1 sudo reboot
-0 7 * * 1 sudo /usr/bin/docker restart hermes2
+10 5 * * 1 sudo reboot
 
 -------------------------------------------------------
 
