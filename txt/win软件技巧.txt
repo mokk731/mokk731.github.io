@@ -236,6 +236,12 @@ NVIDIA 控制面板---3D设置----设置PhysX配置---选择PhysX处理器--独�
     • 插到这台盒子上：我已把工具编译好放在 /mnt/tmp/f3-tools/（f3probe/f3write/f3read + mkfs.fat），插上后跑 f3probe --destructive /dev/sdX 几分钟直接报真实容量。
     • 在 Windows 上：跑 ValiDrive（GRC 出品，几秒抽查）或 H2testw（全盘写读校验，慢但准）。
 
+     Windows 电脑（最现实）：
+       测真实容量：ValiDrive（几秒）或 H2testw（全盘写读，准）
+       修：DiskGenius 删分区 → 新建实测大小的分区（路线 B）；或 ChipGenius 读主控 → 对应量产工具低格（路线 A，根治）
+     手机（Redmi Note 15 Pro）：装“扩容盘检测”类 App 能测真实容量，但无 root 修不了
+    
+
     路线 A：量产工具（根治，主控层面恢复真实容量）
 
     1. Windows 装 ChipGenius，读出 VID/PID 和主控型号（如慧荣 SM3267、联阳 IT1167、芯邦 CBM2099、安国 AU6989）
